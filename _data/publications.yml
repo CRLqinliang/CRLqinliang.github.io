@@ -15,6 +15,17 @@
     - label: "Video 2"
       url: "/files/connectivity-driven-drag-video-2.mp4"
 
+- title: "Sound2Place: Learning Gentle and Stable Robotic Placement from Contact Audio Rewards"
+  authors: "Chenyu Wang, Yidi Li, Liang Qin, Yi Shi, Yanwen Guo, Dimitrios Kanoulas, Weiwei Wan, Kensuke Harada"
+  year: 2027
+  status: "AAAI · Accepted"
+  venue: "The Forty-First AAAI Conference on Artificial Intelligence (AAAI 2027) · Main Technical Track · Accepted"
+  image: "/images/publications/sound2place.png"
+  image_width: 900
+  image_height: 760
+  image_alt: "Sound2Place uses contact audio to evaluate impact and settling, sharing audio rewards between simulated and real robotic placement."
+  summary: "Contact audio rewards guide gentle and stable robotic placement, using reward-consistent generated audio in simulation and microphone feedback for real-world adaptation."
+
 - title: "Differentiable Object Pose Connectivity Metrics for Regrasp Sequence Optimization"
   project_url: "https://ucci22911.github.io/"
   authors: "Liang Qin, Weiwei Wan, Kensuke Harada"
