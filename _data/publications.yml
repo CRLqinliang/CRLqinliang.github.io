@@ -1,13 +1,14 @@
 # Featured manuscripts first, then publications. Shared by the homepage and CV.
 # Unpublished manuscripts omit paper URLs; author-approved demos may be linked.
 - title: "Connectivity-Driven Drag Trajectory Optimization via Energy-Based Soft Dynamic Programming"
+  project_url: "https://ucci22911.github.io/dragweave/"
   authors: "Liang Qin, Weiwei Wan, Yidi Li, Kensuke Harada"
   status: "Manuscript"
   venue: "Manuscript · Publication details forthcoming"
-  image: "/images/publications/drag-experiments.jpg"
-  image_width: 3840
-  image_height: 1444
-  image_alt: "Simulation and real-robot execution sequences for drag trajectory refinement and repair."
+  image: "/images/publications/drag-trajectory-overview.jpg"
+  image_width: 1674
+  image_height: 2160
+  image_alt: "Figure 1: drag trajectory repair and refinement, with optimized paths and multiple feasible real-robot execution sequences."
   summary: "Connectivity-driven optimization of drag trajectories using energy-based soft dynamic programming."
   videos:
     - label: "Video 1"
