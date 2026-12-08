@@ -17,6 +17,8 @@
       url: "/files/connectivity-driven-drag-video-2.mp4"
 
 - title: "Sound2Place: Learning Gentle and Stable Robotic Placement from Contact Audio Rewards"
+  project_url: "https://sound2place.github.io/Sound2Place/"
+  video_url: "https://sound2place.github.io/Sound2Place/static/videos/full_demo.mp4"
   authors: "Chenyu Wang, Yidi Li, Liang Qin, Yi Shi, Yanwen Guo, Dimitrios Kanoulas, Weiwei Wan, Kensuke Harada"
   year: 2027
   status: "AAAI · Accepted"
