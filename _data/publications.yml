@@ -23,6 +23,8 @@
   year: 2027
   status: "AAAI · Accepted"
   venue: "The Forty-First AAAI Conference on Artificial Intelligence (AAAI 2027) · Main Technical Track · Accepted"
+  paper_url: "https://arxiv.org/abs/2612.18391"
+  paper_label: "arXiv"
   image: "/images/publications/sound2place.png"
   image_width: 900
   image_height: 760
