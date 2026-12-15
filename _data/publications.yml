@@ -31,12 +31,12 @@
   image_alt: "Sound2Place uses contact audio to evaluate impact and settling, sharing audio rewards between simulated and real robotic placement."
   summary: "Contact audio rewards guide gentle and stable robotic placement, using reward-consistent generated audio in simulation and microphone feedback for real-world adaptation."
 
-- title: "Differentiable Object Pose Connectivity Metrics for Regrasp Sequence Optimization"
+- title: "Differentiable Shared-Grasp Connectivity Metric for Regrasp Object Pose Planning"
   project_url: "https://ucci22911.github.io/"
   authors: "Liang Qin, Weiwei Wan, Kensuke Harada"
   year: 2026
-  status: "arXiv preprint"
-  venue: "arXiv:2604.14733 · Under review"
+  status: "IEEE Access · Accepted"
+  venue: "IEEE Access · Accepted December 7, 2026"
   paper_url: "https://arxiv.org/abs/2604.14733"
   paper_label: "arXiv"
   pdf_url: "https://arxiv.org/pdf/2604.14733"
